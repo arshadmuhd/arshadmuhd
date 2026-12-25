@@ -13,7 +13,7 @@
 
 <p align="left"> <a href="https://twitter.com/arshu_rshad" target="blank"><img src="https://img.shields.io/twitter/follow/arshu_rshad?logo=twitter&style=for-the-badge" alt="arshu_rshad" /></a> </p>
 
-- 👨‍💻 All of my projects are available at [https://muhammedarshad.com/](https://muhammedarshad.com/)
+- 👨‍💻 All of my projects are available at [https://arshadmuhd.com/](https://arshadmuhd.com/)
 
 - 📫 How to reach me **arshadmuhd2001@gmail.com**
 
